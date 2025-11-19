@@ -1,5 +1,5 @@
 {
-  "name": "@ngeojiajun/code-snippet-server",
+  "name": "@iflow-mcp/code-snippet-server",
   "version": "1.0.1",
   "description": "MCP server to manage code snippets",
   "main": "build/index.js",
